@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Estoque.API/Estoque.API.csproj" />
+  <Project Path="Gateway.API/Gateway.API.csproj" />
+  <Project Path="Vendas.API/Vendas.API.csproj" />
+</Solution>
